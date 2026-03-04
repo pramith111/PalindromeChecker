@@ -6,10 +6,10 @@ public class UC4_CharArray {
 
         String word = "level";
 
-        // Convert string to character array
+        
         char[] chars = word.toCharArray();
 
-        // Two pointer technique
+        
         int start = 0;
         int end = chars.length - 1;
         boolean isPalindrome = true;
@@ -23,9 +23,9 @@ public class UC4_CharArray {
             end--;
         }
 
-        System.out.println("==========================================");
+       
         System.out.println("   UC4: Palindrome Check - Char Array    ");
-        System.out.println("==========================================");
+       
         System.out.println("   Input Word : " + word);
         System.out.println("   Char Array : " + java.util.Arrays.toString(chars));
 
@@ -35,6 +35,6 @@ public class UC4_CharArray {
             System.out.println("   Result     : " + word + " is NOT a palindrome!");
         }
 
-        System.out.println("==========================================");
+       
     }
 }
